@@ -5,3 +5,4 @@
 /public/exports/spreadsheet/*
 !/public/exports/spreadsheet/.gitkeep
 /vendor/
+.env
